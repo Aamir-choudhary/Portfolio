@@ -30,7 +30,7 @@ function Navbar() {
     { id: "skills", lable: "Skills" },
     { id: "projects", lable: "Projects" },
     { id: "education", lable: "Education" },
-    { id: "contect", lable: "Contect" },
+    { id: "contact", lable: "Contact" },
   ];
   return (
     <nav
@@ -61,7 +61,6 @@ function Navbar() {
               }`}
             >
               <button onClick={() => handleMenuItemClick(items.id)}>
-                {" "}
                 {items.lable}
               </button>
             </li>

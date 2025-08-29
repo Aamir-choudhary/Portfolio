@@ -9,7 +9,7 @@ const Contact = () => {
 
   const sendEmail = (e) => {
     e.preventDefault();
-  isSent
+    isSent;
     emailjs
       .sendForm(
         "service_47n0yqe", // Replace with your EmailJS Service ID
